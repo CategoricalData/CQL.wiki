@@ -13,9 +13,5 @@
  - [[Notes for functional programmers]]
  - [[notes for SQL programmers]]
  - [[Scenarios / Case Studies / Use Cases]]
- - Download CQL: http://categorical.info/download.php
- - CQL reference: http://categoricaldata.net/help/index.html
- - CQL academic site: http://categoricaldata.net/cql.html
- - CQL corporate site: http://categorical.info
 
 

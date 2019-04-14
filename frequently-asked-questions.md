@@ -25,11 +25,7 @@ The CQL IDE also supports command-line execution: an CQL program is passed to st
 
 The CQL IDE allows HTML markup to be inserted into CQL files. After a program has compiled, the emit as HTML option in the CQL menu will emit the HTML code. The HTML will contain pretty-printings of the program text, HTML tables for instances, and (possibly) javascript graphs for schemas. To insert HTML, use the keyword html, then brackets, then (*, and then a quoted string (note that because the HTML appears in a string, any quotes and backslashes within that string must be escaped). For example,
 
-``instance I = ...
-
-html  (* "<html>Hello world <a href=\"main.html\">link</a></html>" *)  
-
-instance J = ...``
+``html  (* "<html>Hello world <a href=\"main.html\">link</a></html>" *)``
 
 The CQL tutorial, built-in as the Tutorial example, illustrates HTML output. Alternatively, markdown (a simplified way to write HTML) can be used; use the keyword md instead of html. Note that CQL emits HTML tables that, when clicked, sort themselves by invoking javascript code from
 
@@ -69,17 +65,7 @@ It is possible for an CQL instance to be inconsistent; i.e., for 1 = 2 to be pro
 
 ### Labelled Nulls
 
-Nulls in CQL are labelled; i.e., two null values need not be equal. In addition, there is no way to test if a value is a labelled null. Non-labelled nulls can be defined using optional types in typesides. For example:
-
-``types
-   Nat NullableNat Bool
- functions
-   null : NullableNat
-   in : Nat -> NullableNat	
-   out : NullableNat -> Nat
-   isNull : NullableNat -> Bool
- equations
-    forall x. out (in x) = x``
+Nulls in CQL are labelled; i.e., two null values need not be equal. In addition, there is no way to test if a value is a labelled null. Non-labelled nulls can be defined using optional types in typesides, see the Outer join example for details.
 
 ### Schema, Mapping, Query, Instance, Transform Inference
 

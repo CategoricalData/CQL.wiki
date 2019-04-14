@@ -6,6 +6,8 @@
  - [[how to import and export CSV files]]
  - [[how to create data and schemas from scratch]]
  - [[basic data migration (queries and schema mapping)]]
+ - [[how to use the CQL reference manual]]
+ - [[a brief tour of the built-in examples]]
  - [[beyond the basics]]
 
 ## Further resources:

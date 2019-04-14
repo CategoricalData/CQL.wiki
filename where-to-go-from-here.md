@@ -1,0 +1,7 @@
+- Beef up what you've seen with new features
+- Path equations, cyclic fk's
+- Redo employees
+- Mapping
+- Inclusion functor: schema more!
+- Amphibians
+- Pivot "Graph database"

@@ -1,5 +1,3 @@
-# Welcome to the CQL wiki!
-
 ## CQL Quick Start:
  - [[how to download and run CQL]]
  - [[how to run CQL programs]]
@@ -7,12 +5,14 @@
  - [[how to import and export SQL databases]]
  - [[how to import and export CSV files]]
  - [[how to create data and schemas from scratch]]
+ - [[where to go from here]]
 
 ## Further resources:
- - [[Frequently asked questions]]
- - [[Notes for functional programmers]]
+ - [[frequently asked questions]]
+ - [[notes for functional programmers]]
  - [[notes for SQL programmers]]
- - [[Scenarios / Case Studies / Use Cases]]
- - [[Errata]]
+ - [[scenarios / case studies / use Cases]]
+ - [[errata]]
+ - [[misc]]
 
 

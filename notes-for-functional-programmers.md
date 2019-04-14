@@ -1,0 +1,6 @@
+- Functors and natural transformations
+- Kan extensions
+- Algebraic theories
+- Monads and comonads
+- Regular theories + the chase
+- Polynomial functors

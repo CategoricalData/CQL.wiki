@@ -5,3 +5,4 @@
 - [[corporate site | http://categorical.info]] 
 - [[github | https://github.com/CategoricalData/CQL ]] 
 - [[google group | https://groups.google.com/forum/#!forum/categoricaldata ]]
+- [[youtube | http://www.youtube.com/channel/UC4FSvHYsdEnLz6-dpWyzKxQ ]]

@@ -11,7 +11,7 @@
  - [[frequently asked questions]]
  - [[notes for functional programmers]]
  - [[notes for SQL programmers]]
- - [[scenarios / case studies / use Cases]]
+ - [[scenarios / case studies / use cases]]
  - [[errata]]
  - [[misc]]
 

@@ -1,4 +1,3 @@
-This FAQ is also the landing page for the CQL manual and contains details about CQL's syntax, operational use, and more.
 
 ### Changing the Memory Limit
 

@@ -16,4 +16,6 @@
  - [[errata]]
  - [[intellectual property]]
  - [[misc]]
+ - [[screen shots]]
+ - [[links to sites and papers]]
 

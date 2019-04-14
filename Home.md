@@ -14,5 +14,6 @@
  - [[notes for SQL programmers]]
  - [[scenarios / case studies / use cases]]
  - [[errata]]
+ - [[intellectual property]]
  - [[misc]]
 

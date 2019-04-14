@@ -1,3 +1,4 @@
 - MySQL JDBC driver version 8 is buggy for importing schemas, version 5 works correctly.
 - The CQL IDE's memory usage increases monotonically.
+- The terminate button may not terminate ongoing computation.
 - Errors involve "java.Util.Optional" not being found are likely due to running CQL in a down-level or corrupt java machine.  To solve, use java -version to verify the java version and launch CQL from the command line.

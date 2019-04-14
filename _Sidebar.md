@@ -1,6 +1,6 @@
 - [[wiki home | https://github.com/CategoricalData/CQL/wiki ]] 
 - [[CQL download | http://categorical.info/download.php]] 
-- [[CQL API | http://categoricaldata.net/help/index.html]] 
+- [[CQL API/Manual | http://categoricaldata.net/help/index.html]] 
 - [[academic site | http://categoricaldata.net/cql.html]] 
 - [[corporate site | http://categorical.info]] 
 - [[code | https://github.com/CategoricalData/CQL ]] 

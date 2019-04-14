@@ -1,0 +1,2 @@
+- MySQL JDBC driver version 8 is buggy for importing schemas, version 5 works correctly.
+- The CQL IDE's memory usage increases monotonically.

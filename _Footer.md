@@ -1,0 +1,1 @@
+![Sigma -| Delta -| Pi](http://categoricaldata.net/fql/logo.png)

@@ -6,7 +6,7 @@
  - [[how to import and export CSV files]]
  - [[how to create data and schemas from scratch]]
  - [[basic data migration (queries and schema mapping)]]
- - [[where to go from here]]
+ - [[beyond the basics]]
 
 ## Further resources:
  - [[frequently asked questions]]

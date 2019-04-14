@@ -3,6 +3,7 @@
 - [[CQL API | http://categoricaldata.net/help/index.html]] 
 - [[academic site | http://categoricaldata.net/cql.html]] 
 - [[corporate site | http://categorical.info]] 
-- [[github | https://github.com/CategoricalData/CQL ]] 
+- [[code | https://github.com/CategoricalData/CQL ]] 
 - [[google group | https://groups.google.com/forum/#!forum/categoricaldata ]]
 - [[youtube | http://www.youtube.com/channel/UC4FSvHYsdEnLz6-dpWyzKxQ ]]
+- [[github | https://categoricaldata.github.io/CQL/ ]]

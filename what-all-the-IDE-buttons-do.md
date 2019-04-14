@@ -28,6 +28,9 @@
  - Paste.  Pastes the system clipboard into the main program.
  - Undo.  Undoes the last edit in the main program.
  - Redo.  Redoes the last edit in the main program.
+ - Fold All.  Folds all the braces in the main program.
+ - Unfold All.  Unfolds all the braces in the main program.
+ - Refresh Outline.  Refreshes the main program outline UI.
 
 ### Tools
  - NR Shredder.  Demonstrates how nested relational schemas can be shredded into flat relational schemas.

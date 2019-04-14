@@ -13,5 +13,6 @@
  - [[Notes for functional programmers]]
  - [[notes for SQL programmers]]
  - [[Scenarios / Case Studies / Use Cases]]
+ - [[Errata]]
 
 

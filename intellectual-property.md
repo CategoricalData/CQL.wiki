@@ -1,0 +1,1 @@
+Anyone considering non-trivial commercial use of CQL should contact us to learn about the non-trivial IP issues involved with CQL and related technologies.

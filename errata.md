@@ -2,4 +2,5 @@
 - The CQL IDE's memory usage increases monotonically.
 - The terminate button may not terminate ongoing computation.
 - The text editor does not detect concurrent modification of the opened files.
-- Errors involve "java.Util.Optional" not being found are likely due to running CQL in a down-level or corrupt java machine.  To solve, use java -version to verify the java version and launch CQL from the command line.
+- When ```require_consistency = false```, instance literals may not display as the user expects.
+- Errors involving ```java.util.Optional``` not being found are likely due to running CQL in a down-level or corrupt java machine.  To solve, use ```java -version``` to verify the java version and launch CQL from the command line.

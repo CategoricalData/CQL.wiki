@@ -8,7 +8,6 @@
  - [[basic data migration (queries and schema mapping)]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]
- - [[using the E prover]]
  - [[beyond the basics]]
 
 ## Further resources:

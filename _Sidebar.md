@@ -9,3 +9,4 @@
 - [[meetup | http://www.meetup.com/Categorical-Databases/ ]]
 - [[facebook | https://www.facebook.com/categoricalinformatics ]]
 - [[github | https://categoricaldata.github.io/CQL/ ]]
+- [[email us | https://github.com/CategoricalData/CQL/wiki/info@categorical.info ]]

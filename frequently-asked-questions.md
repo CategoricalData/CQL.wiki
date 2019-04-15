@@ -17,6 +17,11 @@ and running java directly, for example:
 
 On some systems, especially windows systems, the colon in the classpath may need to be replaced with a semi-colon.
 
+### Using the E prover
+
+The [E automated theorem prover](https://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html) can be used with CQL.  Once installed, set the ``e_path`` option to the e executable, for example
+``e_path = "/usr/local/bin/eprover"`` and set the ``prover'' option to ``e''.  Using e is required for the ``check_query'' command, and sometimes e will succeed where CQL's built-in prover will fail.  In general, CQL will be faster for those theories that both it and CQL can decide. 
+
 ### Using CQL without a GUI
 
 The CQL IDE also supports command-line execution: an CQL program is passed to stdin, and an HTML view of the result is output on stdout:

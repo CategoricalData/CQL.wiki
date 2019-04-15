@@ -1,3 +1,5 @@
+To get involved and for all other inquiries, please [email us](info@categorical.info).
+
 ## CQL Quick Start:
  - [[how to download and run CQL]]
  - [[how to run CQL programs]]

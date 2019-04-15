@@ -17,6 +17,7 @@
  - [[scenarios / case studies / use cases]]
  - [[errata]]
  - [[intellectual property]]
+ - [[project ideas]]
  - [[misc and todos]]
 
 To get involved and for all other inquiries, please [email us](info@categorical.info).

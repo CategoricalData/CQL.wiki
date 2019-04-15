@@ -20,5 +20,5 @@ To get involved and for all other inquiries, please [email us](info@categorical.
  - [[scenarios / case studies / use cases]]
  - [[errata]]
  - [[intellectual property]]
- - [[misc]]
+ - [[misc and todos]]
 

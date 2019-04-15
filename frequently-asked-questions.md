@@ -20,7 +20,7 @@ On some systems, especially windows systems, the colon in the classpath may need
 ### Using the E prover
 
 The [E automated theorem prover](https://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html) can be used with CQL.  Once installed, set the ``e_path`` option to the e executable, for example
-``e_path = "/usr/local/bin/eprover"`` and set the ``prover'' option to ``e''.  Using e is required for the ``check_query'' command, and sometimes e will succeed where CQL's built-in prover will fail.  In general, CQL will be faster for those theories that both it and CQL can decide. 
+``e_path = "/usr/local/bin/eprover"`` and set the ``prover`` option to ``e``.  Using e is required for the ``check_query`` command, and sometimes e will succeed where CQL's built-in prover will fail.  In general, CQL will be faster for those theories that both it and CQL can decide. 
 
 ### Using CQL without a GUI
 

@@ -1,6 +1,4 @@
-To get involved and for all other inquiries, please [email us](info@categorical.info).
-
-## CQL Quick Start:
+## Quick Start:
  - [[how to download and run CQL]]
  - [[how to run CQL programs]]
  - [[what all the IDE buttons do]]
@@ -22,3 +20,4 @@ To get involved and for all other inquiries, please [email us](info@categorical.
  - [[intellectual property]]
  - [[misc and todos]]
 
+To get involved and for all other inquiries, please [email us](info@categorical.info).

@@ -1,6 +1,5 @@
 ## Quick Start:
  - [[how to download and run CQL]]
- - [[how to run CQL programs]]
  - [[what all the IDE buttons do]]
  - [[how to import and export SQL databases]]
  - [[how to import and export CSV files]]

@@ -11,13 +11,10 @@
 
 ## Further resources:
  - [[frequently asked questions]]
- - [[notes for functional programmers]]
- - [[notes for SQL programmers]]
  - [[scenarios / case studies / use cases]]
  - [[errata]]
  - [[intellectual property]]
  - [[project ideas]]
- - [[misc and todos]]
  - [[EASIK | https://www.mta.ca/~rrosebru/project/Easik/2.0/about.html ]]
 
 To get involved and for all other inquiries, please [email us](info@categorical.info).

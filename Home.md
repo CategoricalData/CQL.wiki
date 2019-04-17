@@ -5,11 +5,11 @@
  - [[a brief tour of the built-in examples]]
  - [[how to import and export SQL databases | http://categorical.info/sql.php]]
  - [[how to import and export CSV files | http://categorical.info/csv.php]]
- - [[tutorial | http://categorical.info/tutorial.php]]
+ - [[CQL tutorial | http://categorical.info/tutorial.php]]
 
 ## Additional resources:
  - [[frequently asked questions]]
- - [[errata]]
+ - [[CQL errata]]
  - [[project ideas]]
  - [[EASIK | https://www.mta.ca/~rrosebru/project/Easik/2.0/about.html ]]
 

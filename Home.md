@@ -3,12 +3,11 @@
  - [[what all the IDE buttons do]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]
- - [[how to import and export SQL databases]]
- - [[how to import and export CSV files]]
- - [[how to create data and schemas from scratch]]
- - [[basic data migration (queries and schema mapping)]]
+ - [[how to import and export SQL databases | http://categorical.info/sql.php]]
+ - [[how to import and export CSV files | http://categorical.info/csv.php]]
+ - [[tutorial | http://categorical.info/tutorial.php]]
 
-## Further resources:
+## Additional resources:
  - [[frequently asked questions]]
  - [[errata]]
  - [[project ideas]]

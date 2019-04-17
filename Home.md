@@ -11,9 +11,7 @@
 
 ## Further resources:
  - [[frequently asked questions]]
- - [[scenarios / case studies / use cases]]
  - [[errata]]
- - [[intellectual property]]
  - [[project ideas]]
  - [[EASIK | https://www.mta.ca/~rrosebru/project/Easik/2.0/about.html ]]
 

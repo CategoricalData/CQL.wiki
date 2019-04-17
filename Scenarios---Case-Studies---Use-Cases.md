@@ -1,5 +1,0 @@
-- [[Tutorial | https://categoricaldata.net/tutorial.html]]
-- [[Educational Skills Taxonomy | https://categoricaldata.net/AQLTutorialTSP.html]]
-- [[Financial Data Warehousing | https://categoricaldata.net/FinanceIntegration.pdf]]
-- [[Chemistry Model Integration | https://arxiv.org/abs/1903.10579 ]]
-- [[Ontology Integration | http://arxiv.org/abs/1502.05947 ]]

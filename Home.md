@@ -9,7 +9,7 @@
 
 ## Additional resources:
  - [[frequently asked questions]]
- - [[CQL errata]]
+ - [[CQL errata | errata]]
  - [[project ideas]]
  - [[EASIK | https://www.mta.ca/~rrosebru/project/Easik/2.0/about.html ]]
 

@@ -5,7 +5,7 @@
  - [[a brief tour of the built-in examples]]
  - [[how to import and export SQL databases | http://categorical.info/sql.php]]
  - [[how to import and export CSV files | http://categorical.info/csv.php]]
- - [[CQL tutorial | http://categorical.info/tutorial.php]]
+ - [[CQL tutorial | http://categorical.info/tutorial.html]]
 
 ## Additional resources:
  - [[frequently asked questions]]

@@ -8,6 +8,7 @@
  - [[CQL tutorial | http://categorical.info/tutorial.html]]
 
 ## Additional resources:
+ - [[list of JDBC drivers]]
  - [[frequently asked questions]]
  - [[CQL errata | errata]]
  - [[project ideas]]

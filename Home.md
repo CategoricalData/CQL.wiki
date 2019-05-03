@@ -3,9 +3,7 @@
  - [[what all the IDE buttons do]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]
- - [[how to import and export SQL databases | http://categorical.info/sql.php]]
- - [[how to import and export CSV files | http://categorical.info/csv.php]]
- - [[CQL tutorial | http://categorical.info/tutorial.html]]
+ - [[Getting Started with CQL / Quick Start Examples | https://cql.conexus.ai/examples.php]]
 
 ## Additional resources:
  - [[list of JDBC drivers]]

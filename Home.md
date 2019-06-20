@@ -1,5 +1,7 @@
 ## Quick Start:
  - [[how to download and run CQL]]
+ - [[running CQL programs from the command line]]
+ - [[detailed Eclipse build instructions]] 
  - [[what all the IDE buttons do]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]

@@ -1,5 +1,5 @@
 Example:
 
 ``
- java -cp cql.jar catdata.aql.AqlCmdLine <filename.cql>
+ java -Dnashorn.args="--no-deprecation-warning" -cp cql.jar catdata.aql.AqlCmdLine <filename.cql>
 ``

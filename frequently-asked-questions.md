@@ -22,12 +22,6 @@ On some systems, especially windows systems, the colon in the classpath may need
 The [E automated theorem prover](https://wwwlehre.dhbw-stuttgart.de/~sschulz/E/E.html) can be used with CQL.  Once installed, set the ``e_path`` option to the e executable, for example
 ``e_path = "/usr/local/bin/eprover"`` and set the ``prover`` option to ``e``.  Using e is required for the ``check_query`` command, and sometimes e will succeed where CQL's built-in prover will fail.  In general, CQL will be faster for those theories that both it and CQL can decide. 
 
-### Using CQL without a GUI
-
-The CQL IDE also supports command-line execution: an CQL program is passed to stdin, and an HTML view of the result is output on stdout:
-
-``java -cp "./cql.jar" catdata.aql.exp.AqlInACan``
-
 ### HTML markup
 
 The CQL IDE allows HTML markup to be inserted into CQL files. After a program has compiled, the emit as HTML option in the CQL menu will emit the HTML code. The HTML will contain pretty-printings of the program text, HTML tables for instances, and (possibly) javascript graphs for schemas. To insert HTML, use the keyword html, then brackets, then (*, and then a quoted string (note that because the HTML appears in a string, any quotes and backslashes within that string must be escaped). For example,

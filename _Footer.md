@@ -1,1 +1,2 @@
-![Sigma -| Delta -| Pi](http://categoricaldata.net/logo.png)
+![Sigma -| Delta -| Pi](http://categoricaldata.net/logoSmall.png)
+

@@ -1,11 +1,11 @@
 
- - Work through David Spivak's Book using FQL++. The FQL++ tool provides an extensive set of algorithms to compute with finite categories. The goal of this project is to use the FQL++ tool to solve the exercises in Category Theory for Scientists.
+ - Work through David Spivak's Book using CQL. 
 
- - Develop Operads for Domain Specific Languages. The goal of this project is to formalize particular domain specific languages as operads, possibly using the OPL tool.
+ - Develop CQL schemas and typesides for domain specific languages. The goal of this project is to formalize particular domain specific languages as operads.
 
- - Integrate EASIK and FQL. Although the EASIK and FQL tools are based on similar categorical foundations, the tools do not interact particularly well. The goal of this project is to allow the tools to interoperate.
+ - Integrate EASIK and CQL. Although the EASIK and CQL tools are based on similar categorical foundations, they do not integrate as closely as they could. The goal of this project is to allow the tools to interoperate better.
 
- - Integrate CQL and a File System. A file system file and directory forms an acyclic graph, and aliases can be represented as path equations. The files themselves are given by a set-valued functor. The goal of this project is to express a file system as FQL schemas and instances. More speculatively, this could be the first step in a categorical database management system.
+ - Integrate CQL and a file system. A file system file and directory forms an acyclic graph, and aliases can be represented as path equations. The files themselves are given by a set-valued functor. The goal of this project is to express a file system as FQL schemas and instances. More speculatively, this could be the first step in a categorical database management system.
 
  - Develop a Theory of Functorial Data Isomorphism. Describe isomorphisms such as Sigma(F o G)(I) = (Sigma(F) o Sigma(G))(I), and develop a method of inserting them automatically into CQL programs, so that users can program up to isomorphism.
 

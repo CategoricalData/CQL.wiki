@@ -5,3 +5,4 @@
 - When ```require_consistency = false```, instance literals may not display as the user expects.
 - Errors involving ```java.util.Optional``` not being found are likely due to running CQL in a down-level or corrupt java machine.  To solve, use ```java -version``` to verify the java version and launch CQL from the command line.
 - To suppress Nashorn deprecation warnings on stdout, launch java using ```-Dnashorn.args="--no-deprecation-warning"```. 
+- The save dialog will not issue an overwrite prompt when the filename is typed.  This is a look and feel guideline: https://bugs.openjdk.java.net/browse/JDK-8124315

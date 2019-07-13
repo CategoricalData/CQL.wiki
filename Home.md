@@ -3,6 +3,7 @@
  - [[running CQL programs from the command line]]
  - [[detailed Eclipse build instructions]] 
  - [[what all the IDE buttons do]]
+ - [[what all the Viewer panes are]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]
  - [[Getting Started with CQL / Quick Start Examples | https://categoricaldata.net/examples.php]]

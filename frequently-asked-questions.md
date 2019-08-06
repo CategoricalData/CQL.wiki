@@ -1,3 +1,7 @@
+### Transitive Closure
+
+Transitive closure requires chasing with the transitivity implication.  Reflexive, symmetric, transitive closures can be down with Sigma (the Simpsons Likes example).
+
 ### Type inference cannot assign the same string to two sorts
 
 So e.name = e is not allowed even if e:Employee and name:Employee->String and e:String can be expressed.  To work around, write e.name = e@String.

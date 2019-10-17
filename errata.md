@@ -1,4 +1,5 @@
-- MySQL JDBC driver version 8 is buggy for importing schemas, version 5 works correctly.
+- MySQL JDBC driver version 8 is buggy for importing schemas, version 5 works correctly.  
+- For many JDBC drivers, the quote character must be set, e.g. ```jdbc_quote_char = " "```,
 - The CQL IDE's memory usage increases monotonically.
 - The terminate button may not terminate ongoing computation.
 - The text editor does not detect concurrent modification of the opened files.

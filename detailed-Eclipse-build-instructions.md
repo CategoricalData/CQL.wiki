@@ -8,8 +8,8 @@
  5. Click Finish, do not create modules
  6. Right click on cql in the "Package Explorer" window > click Properties
  7. Select Java Build Path > click on Source > click Link Source
- 8. In the Link Source menu click Browse and navigate to the cloned cql github folder > go to src/main/java and click Open
- 9. Follow step 7 and beginning of step 8 but this time in the cloned cql github folder go into the resources folder then click Open
+ 8. In the Link Source menu click Browse and navigate to the cloned cql github folder > go to src and click Open
+ 9. Follow step 7 and beginning of step 8 but this time in the cloned cql github folder go into the resources/open folder then click Open
  10. Still inside the Java Build Path menu after linking the above two folders, click Libraries (you were in the Source tab, now click on the Libraries tab)
  11. In the Libraries tab select Classpath then click Add External JARs...
  12. In the file menu that opens, navigate to your cloned cql github folder > go into the lib folder > select all items in that folder > click Open

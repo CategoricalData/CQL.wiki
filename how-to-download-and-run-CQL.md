@@ -1,12 +1,12 @@
 ### Install Java
 
-To run CQL you must install a java runtime environment or software development kit.  
- - [Oracle's](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (suggested)
- - [AdoptOpenJDK](https://adoptopenjdk.net) 
+To run CQL you must install a java 21+ runtime environment or software development kit.  
+ - [Temurin](https://adoptium.net/temurin/releases) (suggested)
+ 
 
 ### Download CQL
 
-Download the 14mb [cql.jar](http://categoricaldata.net/cql.jar) file.
+Download the latest [cql.jar](https://github.com/CategoricalData/CQL/releases/) file.
 
 ### Run CQL
 

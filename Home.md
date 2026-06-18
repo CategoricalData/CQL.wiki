@@ -6,7 +6,6 @@
  - [[what all the Viewer panes are]]
  - [[how to use the CQL reference manual]]
  - [[a brief tour of the built-in examples]]
- - [[Getting Started with CQL / Quick Start Examples | https://categoricaldata.net/examples.php]]
 
 ## Additional resources:
  - [[list of JDBC drivers]]

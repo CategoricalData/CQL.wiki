@@ -1,8 +1,0 @@
-- [[wiki home | http://github.com/CategoricalData/CQL/wiki ]] 
-- [[CQL Manual | http://categoricaldata.net/help/index.html]] 
-- [[academic site | http://categoricaldata.net/l]] 
-- [[code | http://github.com/CategoricalData/CQL ]] 
-- [[google group | http://groups.google.com/forum/#!forum/categoricaldata ]]
-- [[youtube | http://www.youtube.com/channel/UC4FSvHYsdEnLz6-dpWyzKxQ ]]
-- [[meetup | http://www.meetup.com/Categorical-Databases/ ]]
-- [[github | https://categoricaldata.github.io/CQL/ ]]
